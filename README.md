@@ -1,34 +1,102 @@
 # Paul Ducey Consulting Cannabis Co. — Ops Platform Demo
 
-A portfolio demo of a cannabis retail & production operations platform. **This is a
-clean-room rebuild**: original code, a fictional brand, and a fully synthetic dataset,
-built to demonstrate the kind of multi-site retail and production intelligence tooling
-I build professionally at a real cannabis operator. **No proprietary code, schema, or
-real business data from that job is included anywhere in this project.**
+![Landing page](docs/screenshots/landing.png)
 
-**Live demo:** _add your Vercel URL here after deploying_
+A portfolio demo of a cannabis retail & production operations platform.
 
-## What this demonstrates
+**This is a clean-room rebuild: original code, a fictional brand, and a fully
+synthetic dataset**, built to demonstrate the kind of multi-site retail and
+production-intelligence tooling I build professionally at a real cannabis operator.
+**No proprietary code, schema, or real business data from that job is included
+anywhere in this project** — see [`docs/CASE_STUDY.md`](docs/CASE_STUDY.md) for the
+engineering decisions behind it.
 
-| Screen | Skill |
-|---|---|
-| [Production / PAR Planning](./app/production) | Inventory planning math (safety stock, lead time), a tier-priority allocation waterfall for constrained supply |
-| [Retail Velocity & Inventory](./app/retail) | TRUE velocity analytics (units sold ÷ days actually on the floor, not calendar days), multi-site data modeling |
-| [Wholesale CRM Pipeline](./app/wholesale) | B2B deal-flow pipeline design, account data modeling |
-| [Harvest-to-Sale Traceability](./app/traceability) | Data visualization — a hand-written SVG Sankey layout (`lib/sankey.ts`), no charting library |
+**Live demo:** _add your Vercel URL here after deploying —see "Deploying" below_
 
-## Stack
+## Screens
 
-- **Next.js 16 (App Router) + TypeScript + Tailwind CSS 4** — one deployable app.
-- **No database.** A deterministic seed script (`lib/generateFixtures.ts`, seeded PRNG)
-  generates the entire synthetic dataset once into committed JSON fixtures under
-  `data/fixtures/`. Server Components read them directly — nothing to provision,
-  nothing that can go down.
-- **Recharts** for bar charts; a small original SVG Sankey renderer for the
-  traceability view.
-- All business logic (`lib/metrics.ts`) — velocity, PAR/safety-stock targets, tier
-  allocation — is written fresh to express general operations-planning concepts, not
-  copied from any employer's codebase.
+### Production / PAR Planning
+System-wide demand vs. production targets: a safety-stock buffer sized against
+demand across *all* stores (not the worst single store), and a tier-priority
+allocation waterfall showing exactly which tier absorbs the shortfall when supply
+is constrained.
+
+![Production planning screen](docs/screenshots/production.png)
+
+### Retail Velocity & Inventory
+TRUE velocity — units sold ÷ days the product was *actually on the floor*, not
+calendar days — so a stockout doesn't make a popular product look slow. Filterable
+by store, with stock health computed against each store's share of system PAR.
+
+![Retail velocity screen](docs/screenshots/retail.png)
+
+### Wholesale CRM Pipeline
+A four-stage deal-flow kanban (Prospect → Sampling → Ordering → Repeat) across 25
+fictional B2B accounts, with buyer contacts and recent order value.
+
+![Wholesale CRM screen](docs/screenshots/wholesale.png)
+
+### Harvest-to-Sale Traceability
+Every gram traced from harvest batch → processing step → product tier → sale
+channel, rendered with a **hand-written SVG Sankey layout** — no charting library.
+See [`lib/sankey.ts`](lib/sankey.ts) and the write-up in the case study.
+
+![Traceability screen](docs/screenshots/traceability.png)
+
+## Architecture
+
+No database, no external services. A seeded generator produces the entire dataset
+once; everything downstream is a pure function over committed JSON.
+
+```mermaid
+flowchart LR
+    subgraph gen ["Build time (once, deterministic)"]
+        seed["lib/generateFixtures.ts\n(mulberry32-seeded PRNG)"]
+        fixtures[("data/fixtures/*.json\n(committed to git)")]
+        seed --> fixtures
+    end
+    subgraph app ["Request time (Next.js Server Components)"]
+        data["lib/data.ts\naggregation layer"]
+        metrics["lib/metrics.ts\nvelocity · PAR · allocation"]
+        pages["app/*/page.tsx"]
+        data --> pages
+        metrics --> data
+    end
+    fixtures --> data
+```
+
+Why no database: this is a **display demo, not a CRUD app** — there's nothing to
+write. Removing the database removes an entire class of deploy failure (connection
+strings, migrations, cold starts, a service that can go down) from something whose
+only job is to look good when a recruiter clicks a link.
+
+## Tech stack
+
+| Layer | Choice | Why |
+|---|---|---|
+| Framework | Next.js 16 (App Router) + TypeScript | Server Components do the data aggregation server-side; one deployable unit |
+| Styling | Tailwind CSS 4 | Design tokens as CSS custom properties, dark-mode-aware |
+| Charts | Recharts (bar charts) + a from-scratch SVG Sankey | Recharts for standard charts; Sankey needed control Recharts doesn't offer |
+| Data | Committed JSON fixtures, generated by a seeded PRNG | Zero infrastructure; fully reproducible |
+| Hosting | Vercel free tier | Zero config for a database-less Next.js app |
+
+## Key engineering decisions
+
+Full rationale in [`docs/CASE_STUDY.md`](docs/CASE_STUDY.md) — highlights:
+
+- **TRUE velocity, not raw units/day** — dividing by calendar days penalizes
+  products that were simply out of stock, making them look unpopular instead of
+  understocked. See `trueVelocity()` in [`lib/metrics.ts`](lib/metrics.ts).
+- **System-wide safety stock, not per-store max** — sizing the buffer off the
+  worst store inflates it everywhere; pooling demand and buffering the total is
+  both cheaper and statistically correct.
+- **A tier-priority allocation waterfall** — when supply is short, the shortfall
+  should land predictably on one tier, not blend invisibly across all of them.
+- **A hand-written Sankey layout** (`lib/sankey.ts`) — no d3-sankey dependency.
+  Node height by conserved flow, link stacking to avoid overlap, single global
+  pixel scale across all four columns.
+- **A deterministic seeded dataset** — regenerating the fixtures produces byte-
+  identical output, so the dataset is reviewable in a git diff like any other code.
 
 ## Running locally
 
@@ -37,8 +105,8 @@ npm install
 npm run dev
 ```
 
-Open http://localhost:3000. To regenerate the synthetic dataset (deterministic — same
-output every time):
+Open http://localhost:3000. To regenerate the synthetic dataset (deterministic —
+identical output every run):
 
 ```bash
 npx tsx lib/generateFixtures.ts
@@ -53,3 +121,21 @@ npx vercel --prod
 ```
 
 or connect the GitHub repo in the Vercel dashboard for auto-deploy on push.
+
+## Project structure
+
+```
+app/                    Next.js App Router pages (one per screen)
+components/
+  charts/               Recharts wrappers + the custom Sankey renderer
+  ui/                    Shared Card, Table, Nav, Badge
+lib/
+  generateFixtures.ts    Deterministic synthetic dataset generator (run once)
+  metrics.ts             Original business logic: velocity, PAR, allocation
+  sankey.ts              From-scratch Sankey layout algorithm
+  data.ts                Server-side aggregation layer consumed by pages
+data/fixtures/           Committed JSON — the entire "backend"
+docs/
+  screenshots/           Screenshots used in this README
+  CASE_STUDY.md          Engineering write-up: decisions and trade-offs
+```
