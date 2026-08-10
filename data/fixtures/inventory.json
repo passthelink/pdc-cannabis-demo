@@ -1,0 +1,464 @@
+[
+  {
+    "locationId": "loc-riverside",
+    "productId": "p-reserve-sunset-35",
+    "room": "Sales Floor - Riverside",
+    "quantity": 90,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-riverside",
+    "productId": "p-reserve-sunset-7",
+    "room": "Sales Floor - Riverside",
+    "quantity": 38,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-riverside",
+    "productId": "p-reserve-nova-35",
+    "room": "Sales Floor - Riverside",
+    "quantity": 26,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-riverside",
+    "productId": "p-reserve-pr",
+    "room": "Sales Floor - Riverside",
+    "quantity": 53,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-riverside",
+    "productId": "p-craft-velvet-35",
+    "room": "Overflow Room - Riverside",
+    "quantity": 95,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-riverside",
+    "productId": "p-craft-velvet-14",
+    "room": "Sales Floor - Riverside",
+    "quantity": 36,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-riverside",
+    "productId": "p-craft-ember-35",
+    "room": "Sales Floor - Riverside",
+    "quantity": 152,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-riverside",
+    "productId": "p-craft-pr2",
+    "room": "Overflow Room - Riverside",
+    "quantity": 85,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-riverside",
+    "productId": "p-craft-vape",
+    "room": "Sales Floor - Riverside",
+    "quantity": 86,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-riverside",
+    "productId": "p-core-frost-14",
+    "room": "Sales Floor - Riverside",
+    "quantity": 135,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-riverside",
+    "productId": "p-core-frost-28",
+    "room": "Sales Floor - Riverside",
+    "quantity": 207,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-riverside",
+    "productId": "p-core-golden-14",
+    "room": "Sales Floor - Riverside",
+    "quantity": 20,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-riverside",
+    "productId": "p-core-solstice-28",
+    "room": "Sales Floor - Riverside",
+    "quantity": 264,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-riverside",
+    "productId": "p-core-pr5",
+    "room": "Sales Floor - Riverside",
+    "quantity": 56,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-riverside",
+    "productId": "p-core-vape1",
+    "room": "Sales Floor - Riverside",
+    "quantity": 204,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-riverside",
+    "productId": "p-core-vape2",
+    "room": "Sales Floor - Riverside",
+    "quantity": 110,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-riverside",
+    "productId": "p-core-gummies-10",
+    "room": "Overflow Room - Riverside",
+    "quantity": 185,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-riverside",
+    "productId": "p-core-gummies-100",
+    "room": "Sales Floor - Riverside",
+    "quantity": 183,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-riverside",
+    "productId": "p-value-lowtide-28",
+    "room": "Sales Floor - Riverside",
+    "quantity": 112,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-riverside",
+    "productId": "p-value-lowtide-lb",
+    "room": "Sales Floor - Riverside",
+    "quantity": 323,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-riverside",
+    "productId": "p-value-eastbay-28",
+    "room": "Sales Floor - Riverside",
+    "quantity": 345,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-riverside",
+    "productId": "p-value-pr10",
+    "room": "Sales Floor - Riverside",
+    "quantity": 307,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-harborview",
+    "productId": "p-reserve-sunset-35",
+    "room": "Sales Floor - Harborview",
+    "quantity": 72,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-harborview",
+    "productId": "p-reserve-sunset-7",
+    "room": "Sales Floor - Harborview",
+    "quantity": 57,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-harborview",
+    "productId": "p-reserve-nova-35",
+    "room": "Sales Floor - Harborview",
+    "quantity": 29,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-harborview",
+    "productId": "p-reserve-pr",
+    "room": "Sales Floor - Harborview",
+    "quantity": 79,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-harborview",
+    "productId": "p-craft-velvet-35",
+    "room": "Sales Floor - Harborview",
+    "quantity": 114,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-harborview",
+    "productId": "p-craft-velvet-14",
+    "room": "Sales Floor - Harborview",
+    "quantity": 114,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-harborview",
+    "productId": "p-craft-ember-35",
+    "room": "Overflow Room - Harborview",
+    "quantity": 108,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-harborview",
+    "productId": "p-craft-pr2",
+    "room": "Sales Floor - Harborview",
+    "quantity": 99,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-harborview",
+    "productId": "p-craft-vape",
+    "room": "Sales Floor - Harborview",
+    "quantity": 90,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-harborview",
+    "productId": "p-core-frost-14",
+    "room": "Sales Floor - Harborview",
+    "quantity": 45,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-harborview",
+    "productId": "p-core-frost-28",
+    "room": "Sales Floor - Harborview",
+    "quantity": 233,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-harborview",
+    "productId": "p-core-golden-14",
+    "room": "Sales Floor - Harborview",
+    "quantity": 214,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-harborview",
+    "productId": "p-core-solstice-28",
+    "room": "Overflow Room - Harborview",
+    "quantity": 195,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-harborview",
+    "productId": "p-core-pr5",
+    "room": "Sales Floor - Harborview",
+    "quantity": 210,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-harborview",
+    "productId": "p-core-vape1",
+    "room": "Sales Floor - Harborview",
+    "quantity": 124,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-harborview",
+    "productId": "p-core-vape2",
+    "room": "Sales Floor - Harborview",
+    "quantity": 183,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-harborview",
+    "productId": "p-core-gummies-10",
+    "room": "Sales Floor - Harborview",
+    "quantity": 221,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-harborview",
+    "productId": "p-core-gummies-100",
+    "room": "Overflow Room - Harborview",
+    "quantity": 26,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-harborview",
+    "productId": "p-value-lowtide-28",
+    "room": "Sales Floor - Harborview",
+    "quantity": 278,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-harborview",
+    "productId": "p-value-lowtide-lb",
+    "room": "Sales Floor - Harborview",
+    "quantity": 185,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-harborview",
+    "productId": "p-value-eastbay-28",
+    "room": "Sales Floor - Harborview",
+    "quantity": 279,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-harborview",
+    "productId": "p-value-pr10",
+    "room": "Sales Floor - Harborview",
+    "quantity": 154,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-millbrook",
+    "productId": "p-reserve-sunset-35",
+    "room": "Overflow Room - Millbrook",
+    "quantity": 86,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-millbrook",
+    "productId": "p-reserve-sunset-7",
+    "room": "Overflow Room - Millbrook",
+    "quantity": 29,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-millbrook",
+    "productId": "p-reserve-nova-35",
+    "room": "Overflow Room - Millbrook",
+    "quantity": 28,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-millbrook",
+    "productId": "p-reserve-pr",
+    "room": "Overflow Room - Millbrook",
+    "quantity": 37,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-millbrook",
+    "productId": "p-craft-velvet-35",
+    "room": "Sales Floor - Millbrook",
+    "quantity": 29,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-millbrook",
+    "productId": "p-craft-velvet-14",
+    "room": "Overflow Room - Millbrook",
+    "quantity": 117,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-millbrook",
+    "productId": "p-craft-ember-35",
+    "room": "Sales Floor - Millbrook",
+    "quantity": 90,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-millbrook",
+    "productId": "p-craft-pr2",
+    "room": "Sales Floor - Millbrook",
+    "quantity": 30,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-millbrook",
+    "productId": "p-craft-vape",
+    "room": "Sales Floor - Millbrook",
+    "quantity": 27,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-millbrook",
+    "productId": "p-core-frost-14",
+    "room": "Sales Floor - Millbrook",
+    "quantity": 184,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-millbrook",
+    "productId": "p-core-frost-28",
+    "room": "Sales Floor - Millbrook",
+    "quantity": 239,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-millbrook",
+    "productId": "p-core-golden-14",
+    "room": "Sales Floor - Millbrook",
+    "quantity": 166,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-millbrook",
+    "productId": "p-core-solstice-28",
+    "room": "Sales Floor - Millbrook",
+    "quantity": 267,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-millbrook",
+    "productId": "p-core-pr5",
+    "room": "Sales Floor - Millbrook",
+    "quantity": 180,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-millbrook",
+    "productId": "p-core-vape1",
+    "room": "Sales Floor - Millbrook",
+    "quantity": 197,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-millbrook",
+    "productId": "p-core-vape2",
+    "room": "Sales Floor - Millbrook",
+    "quantity": 169,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-millbrook",
+    "productId": "p-core-gummies-10",
+    "room": "Sales Floor - Millbrook",
+    "quantity": 232,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-millbrook",
+    "productId": "p-core-gummies-100",
+    "room": "Sales Floor - Millbrook",
+    "quantity": 24,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-millbrook",
+    "productId": "p-value-lowtide-28",
+    "room": "Sales Floor - Millbrook",
+    "quantity": 323,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-millbrook",
+    "productId": "p-value-lowtide-lb",
+    "room": "Sales Floor - Millbrook",
+    "quantity": 96,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-millbrook",
+    "productId": "p-value-eastbay-28",
+    "room": "Sales Floor - Millbrook",
+    "quantity": 345,
+    "asOf": "2026-08-03"
+  },
+  {
+    "locationId": "loc-millbrook",
+    "productId": "p-value-pr10",
+    "room": "Sales Floor - Millbrook",
+    "quantity": 343,
+    "asOf": "2026-08-03"
+  }
+]

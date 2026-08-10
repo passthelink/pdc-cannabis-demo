@@ -1,0 +1,325 @@
+{
+  "nodes": [
+    "H-2026-100",
+    "H-2026-101",
+    "H-2026-102",
+    "H-2026-103",
+    "H-2026-104",
+    "H-2026-105",
+    "H-2026-106",
+    "H-2026-107",
+    "Flower Packaging",
+    "Pre-Roll Conversion",
+    "Vape Extraction",
+    "Edible Infusion",
+    "Reserve",
+    "Craft",
+    "Core",
+    "Value",
+    "Retail Sale",
+    "Wholesale Sale",
+    "Outlet Sale"
+  ],
+  "links": [
+    {
+      "source": "H-2026-100",
+      "target": "Flower Packaging",
+      "valueG": 1155
+    },
+    {
+      "source": "H-2026-100",
+      "target": "Pre-Roll Conversion",
+      "valueG": 816
+    },
+    {
+      "source": "H-2026-100",
+      "target": "Vape Extraction",
+      "valueG": 1832
+    },
+    {
+      "source": "H-2026-100",
+      "target": "Edible Infusion",
+      "valueG": 800
+    },
+    {
+      "source": "H-2026-101",
+      "target": "Flower Packaging",
+      "valueG": 1255
+    },
+    {
+      "source": "H-2026-101",
+      "target": "Pre-Roll Conversion",
+      "valueG": 3470
+    },
+    {
+      "source": "H-2026-101",
+      "target": "Vape Extraction",
+      "valueG": 2018
+    },
+    {
+      "source": "H-2026-101",
+      "target": "Edible Infusion",
+      "valueG": 2363
+    },
+    {
+      "source": "H-2026-102",
+      "target": "Flower Packaging",
+      "valueG": 1378
+    },
+    {
+      "source": "H-2026-102",
+      "target": "Pre-Roll Conversion",
+      "valueG": 1399
+    },
+    {
+      "source": "H-2026-102",
+      "target": "Vape Extraction",
+      "valueG": 1972
+    },
+    {
+      "source": "H-2026-102",
+      "target": "Edible Infusion",
+      "valueG": 1993
+    },
+    {
+      "source": "H-2026-103",
+      "target": "Flower Packaging",
+      "valueG": 1107
+    },
+    {
+      "source": "H-2026-103",
+      "target": "Pre-Roll Conversion",
+      "valueG": 2065
+    },
+    {
+      "source": "H-2026-103",
+      "target": "Vape Extraction",
+      "valueG": 1586
+    },
+    {
+      "source": "H-2026-103",
+      "target": "Edible Infusion",
+      "valueG": 1587
+    },
+    {
+      "source": "H-2026-104",
+      "target": "Flower Packaging",
+      "valueG": 1957
+    },
+    {
+      "source": "H-2026-104",
+      "target": "Pre-Roll Conversion",
+      "valueG": 1740
+    },
+    {
+      "source": "H-2026-104",
+      "target": "Vape Extraction",
+      "valueG": 2511
+    },
+    {
+      "source": "H-2026-104",
+      "target": "Edible Infusion",
+      "valueG": 1760
+    },
+    {
+      "source": "H-2026-105",
+      "target": "Flower Packaging",
+      "valueG": 2332
+    },
+    {
+      "source": "H-2026-105",
+      "target": "Pre-Roll Conversion",
+      "valueG": 2903
+    },
+    {
+      "source": "H-2026-105",
+      "target": "Vape Extraction",
+      "valueG": 2857
+    },
+    {
+      "source": "H-2026-105",
+      "target": "Edible Infusion",
+      "valueG": 2400
+    },
+    {
+      "source": "H-2026-106",
+      "target": "Flower Packaging",
+      "valueG": 3053
+    },
+    {
+      "source": "H-2026-106",
+      "target": "Pre-Roll Conversion",
+      "valueG": 1569
+    },
+    {
+      "source": "H-2026-106",
+      "target": "Vape Extraction",
+      "valueG": 2623
+    },
+    {
+      "source": "H-2026-106",
+      "target": "Edible Infusion",
+      "valueG": 3009
+    },
+    {
+      "source": "H-2026-107",
+      "target": "Flower Packaging",
+      "valueG": 1508
+    },
+    {
+      "source": "H-2026-107",
+      "target": "Pre-Roll Conversion",
+      "valueG": 2069
+    },
+    {
+      "source": "H-2026-107",
+      "target": "Vape Extraction",
+      "valueG": 2310
+    },
+    {
+      "source": "H-2026-107",
+      "target": "Edible Infusion",
+      "valueG": 2005
+    },
+    {
+      "source": "Flower Packaging",
+      "target": "Reserve",
+      "valueG": 4713
+    },
+    {
+      "source": "Flower Packaging",
+      "target": "Craft",
+      "valueG": 2463
+    },
+    {
+      "source": "Flower Packaging",
+      "target": "Core",
+      "valueG": 4034
+    },
+    {
+      "source": "Flower Packaging",
+      "target": "Value",
+      "valueG": 2535
+    },
+    {
+      "source": "Pre-Roll Conversion",
+      "target": "Reserve",
+      "valueG": 3266
+    },
+    {
+      "source": "Pre-Roll Conversion",
+      "target": "Craft",
+      "valueG": 2894
+    },
+    {
+      "source": "Pre-Roll Conversion",
+      "target": "Core",
+      "valueG": 5047
+    },
+    {
+      "source": "Pre-Roll Conversion",
+      "target": "Value",
+      "valueG": 4824
+    },
+    {
+      "source": "Vape Extraction",
+      "target": "Reserve",
+      "valueG": 2492
+    },
+    {
+      "source": "Vape Extraction",
+      "target": "Craft",
+      "valueG": 3782
+    },
+    {
+      "source": "Vape Extraction",
+      "target": "Core",
+      "valueG": 5250
+    },
+    {
+      "source": "Vape Extraction",
+      "target": "Value",
+      "valueG": 6185
+    },
+    {
+      "source": "Edible Infusion",
+      "target": "Reserve",
+      "valueG": 2616
+    },
+    {
+      "source": "Edible Infusion",
+      "target": "Craft",
+      "valueG": 4256
+    },
+    {
+      "source": "Edible Infusion",
+      "target": "Core",
+      "valueG": 2439
+    },
+    {
+      "source": "Edible Infusion",
+      "target": "Value",
+      "valueG": 6606
+    },
+    {
+      "source": "Reserve",
+      "target": "Retail Sale",
+      "valueG": 5816
+    },
+    {
+      "source": "Reserve",
+      "target": "Wholesale Sale",
+      "valueG": 5089
+    },
+    {
+      "source": "Reserve",
+      "target": "Outlet Sale",
+      "valueG": 2182
+    },
+    {
+      "source": "Craft",
+      "target": "Retail Sale",
+      "valueG": 5953
+    },
+    {
+      "source": "Craft",
+      "target": "Wholesale Sale",
+      "valueG": 5209
+    },
+    {
+      "source": "Craft",
+      "target": "Outlet Sale",
+      "valueG": 2233
+    },
+    {
+      "source": "Core",
+      "target": "Retail Sale",
+      "valueG": 7453
+    },
+    {
+      "source": "Core",
+      "target": "Wholesale Sale",
+      "valueG": 6522
+    },
+    {
+      "source": "Core",
+      "target": "Outlet Sale",
+      "valueG": 2795
+    },
+    {
+      "source": "Value",
+      "target": "Retail Sale",
+      "valueG": 8956
+    },
+    {
+      "source": "Value",
+      "target": "Wholesale Sale",
+      "valueG": 7836
+    },
+    {
+      "source": "Value",
+      "target": "Outlet Sale",
+      "valueG": 3358
+    }
+  ]
+}

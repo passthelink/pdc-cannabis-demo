@@ -1,0 +1,58 @@
+[
+  {
+    "id": "H-2026-100",
+    "strain": "Sunset Sherbet",
+    "harvestDate": "2026-06-05",
+    "wetWeightG": 18413,
+    "dryWeightG": 4603
+  },
+  {
+    "id": "H-2026-101",
+    "strain": "Nova Haze",
+    "harvestDate": "2026-05-13",
+    "wetWeightG": 35022,
+    "dryWeightG": 9106
+  },
+  {
+    "id": "H-2026-102",
+    "strain": "Velvet OG",
+    "harvestDate": "2026-06-09",
+    "wetWeightG": 26969,
+    "dryWeightG": 6742
+  },
+  {
+    "id": "H-2026-103",
+    "strain": "Ember Diesel",
+    "harvestDate": "2026-06-05",
+    "wetWeightG": 24402,
+    "dryWeightG": 6345
+  },
+  {
+    "id": "H-2026-104",
+    "strain": "Frostbite",
+    "harvestDate": "2026-06-01",
+    "wetWeightG": 31870,
+    "dryWeightG": 7968
+  },
+  {
+    "id": "H-2026-105",
+    "strain": "Golden Ratio",
+    "harvestDate": "2026-05-31",
+    "wetWeightG": 40352,
+    "dryWeightG": 10492
+  },
+  {
+    "id": "H-2026-106",
+    "strain": "Solstice Sour",
+    "harvestDate": "2026-05-30",
+    "wetWeightG": 37976,
+    "dryWeightG": 10254
+  },
+  {
+    "id": "H-2026-107",
+    "strain": "Low Tide",
+    "harvestDate": "2026-05-22",
+    "wetWeightG": 32885,
+    "dryWeightG": 7892
+  }
+]

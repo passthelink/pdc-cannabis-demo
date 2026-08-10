@@ -1,0 +1,222 @@
+[
+  {
+    "id": "p-reserve-sunset-35",
+    "sku": "RES-SS-35",
+    "name": "Sunset Sherbet 3.5g",
+    "strain": "Sunset Sherbet",
+    "category": "Flower",
+    "tier": "Reserve",
+    "unit": "g",
+    "packageSize": 3.5
+  },
+  {
+    "id": "p-reserve-sunset-7",
+    "sku": "RES-SS-7",
+    "name": "Sunset Sherbet 7g",
+    "strain": "Sunset Sherbet",
+    "category": "Flower",
+    "tier": "Reserve",
+    "unit": "g",
+    "packageSize": 7
+  },
+  {
+    "id": "p-reserve-nova-35",
+    "sku": "RES-NH-35",
+    "name": "Nova Haze 3.5g",
+    "strain": "Nova Haze",
+    "category": "Flower",
+    "tier": "Reserve",
+    "unit": "g",
+    "packageSize": 3.5
+  },
+  {
+    "id": "p-reserve-pr",
+    "sku": "RES-SS-PR1",
+    "name": "Sunset Sherbet Pre-Roll",
+    "strain": "Sunset Sherbet",
+    "category": "Pre-Roll",
+    "tier": "Reserve",
+    "unit": "unit",
+    "packageSize": 1
+  },
+  {
+    "id": "p-craft-velvet-35",
+    "sku": "CRF-VOG-35",
+    "name": "Velvet OG 3.5g",
+    "strain": "Velvet OG",
+    "category": "Flower",
+    "tier": "Craft",
+    "unit": "g",
+    "packageSize": 3.5
+  },
+  {
+    "id": "p-craft-velvet-14",
+    "sku": "CRF-VOG-14",
+    "name": "Velvet OG 14g",
+    "strain": "Velvet OG",
+    "category": "Flower",
+    "tier": "Craft",
+    "unit": "g",
+    "packageSize": 14
+  },
+  {
+    "id": "p-craft-ember-35",
+    "sku": "CRF-ED-35",
+    "name": "Ember Diesel 3.5g",
+    "strain": "Ember Diesel",
+    "category": "Flower",
+    "tier": "Craft",
+    "unit": "g",
+    "packageSize": 3.5
+  },
+  {
+    "id": "p-craft-pr2",
+    "sku": "CRF-VOG-PR2",
+    "name": "Velvet OG Pre-Roll 2-Pack",
+    "strain": "Velvet OG",
+    "category": "Pre-Roll",
+    "tier": "Craft",
+    "unit": "unit",
+    "packageSize": 2
+  },
+  {
+    "id": "p-craft-vape",
+    "sku": "CRF-VP-05",
+    "name": "Ember Diesel Vape 0.5g",
+    "strain": "Ember Diesel",
+    "category": "Vape",
+    "tier": "Craft",
+    "unit": "g",
+    "packageSize": 0.5
+  },
+  {
+    "id": "p-core-frost-14",
+    "sku": "COR-FB-14",
+    "name": "Frostbite 14g",
+    "strain": "Frostbite",
+    "category": "Flower",
+    "tier": "Core",
+    "unit": "g",
+    "packageSize": 14
+  },
+  {
+    "id": "p-core-frost-28",
+    "sku": "COR-FB-28",
+    "name": "Frostbite 28g",
+    "strain": "Frostbite",
+    "category": "Flower",
+    "tier": "Core",
+    "unit": "g",
+    "packageSize": 28
+  },
+  {
+    "id": "p-core-golden-14",
+    "sku": "COR-GR-14",
+    "name": "Golden Ratio 14g",
+    "strain": "Golden Ratio",
+    "category": "Flower",
+    "tier": "Core",
+    "unit": "g",
+    "packageSize": 14
+  },
+  {
+    "id": "p-core-solstice-28",
+    "sku": "COR-SS2-28",
+    "name": "Solstice Sour 28g",
+    "strain": "Solstice Sour",
+    "category": "Flower",
+    "tier": "Core",
+    "unit": "g",
+    "packageSize": 28
+  },
+  {
+    "id": "p-core-pr5",
+    "sku": "COR-FB-PR5",
+    "name": "Frostbite Pre-Roll 5-Pack",
+    "strain": "Frostbite",
+    "category": "Pre-Roll",
+    "tier": "Core",
+    "unit": "unit",
+    "packageSize": 5
+  },
+  {
+    "id": "p-core-vape1",
+    "sku": "COR-VP-05A",
+    "name": "Golden Ratio Vape 0.5g",
+    "strain": "Golden Ratio",
+    "category": "Vape",
+    "tier": "Core",
+    "unit": "g",
+    "packageSize": 0.5
+  },
+  {
+    "id": "p-core-vape2",
+    "sku": "COR-VP-05B",
+    "name": "Solstice Sour Vape 0.5g",
+    "strain": "Solstice Sour",
+    "category": "Vape",
+    "tier": "Core",
+    "unit": "g",
+    "packageSize": 0.5
+  },
+  {
+    "id": "p-core-gummies-10",
+    "sku": "COR-GUM-10",
+    "name": "Citrus Gummies 10mg (10-pack)",
+    "strain": "N/A",
+    "category": "Edible",
+    "tier": "Core",
+    "unit": "unit",
+    "packageSize": 10
+  },
+  {
+    "id": "p-core-gummies-100",
+    "sku": "COR-GUM-100",
+    "name": "Citrus Gummies 100mg (10-pack)",
+    "strain": "N/A",
+    "category": "Edible",
+    "tier": "Core",
+    "unit": "unit",
+    "packageSize": 10
+  },
+  {
+    "id": "p-value-lowtide-28",
+    "sku": "VAL-LT-28",
+    "name": "Low Tide 28g",
+    "strain": "Low Tide",
+    "category": "Flower",
+    "tier": "Value",
+    "unit": "g",
+    "packageSize": 28
+  },
+  {
+    "id": "p-value-lowtide-lb",
+    "sku": "VAL-LT-448",
+    "name": "Low Tide 1lb (Outlet)",
+    "strain": "Low Tide",
+    "category": "Flower",
+    "tier": "Value",
+    "unit": "g",
+    "packageSize": 448
+  },
+  {
+    "id": "p-value-eastbay-28",
+    "sku": "VAL-EB-28",
+    "name": "East Bay 28g",
+    "strain": "East Bay",
+    "category": "Flower",
+    "tier": "Value",
+    "unit": "g",
+    "packageSize": 28
+  },
+  {
+    "id": "p-value-pr10",
+    "sku": "VAL-LT-PR10",
+    "name": "Low Tide Shake Pre-Roll 10-Pack",
+    "strain": "Low Tide",
+    "category": "Pre-Roll",
+    "tier": "Value",
+    "unit": "unit",
+    "packageSize": 10
+  }
+]

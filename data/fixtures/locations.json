@@ -1,0 +1,30 @@
+[
+  {
+    "id": "loc-riverside",
+    "name": "Riverside",
+    "city": "Riverside",
+    "state": "MA",
+    "kind": "retail"
+  },
+  {
+    "id": "loc-harborview",
+    "name": "Harborview",
+    "city": "Harborview",
+    "state": "MA",
+    "kind": "retail"
+  },
+  {
+    "id": "loc-millbrook",
+    "name": "Millbrook",
+    "city": "Millbrook",
+    "state": "MA",
+    "kind": "retail"
+  },
+  {
+    "id": "loc-cultivation",
+    "name": "Cultivation Campus",
+    "city": "Millbrook",
+    "state": "MA",
+    "kind": "production"
+  }
+]
